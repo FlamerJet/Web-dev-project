@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Shop<span>Ease.</span></div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="header-right">
+        <input type="text" id="search" placeholder="Search products...">
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="tagline">NEW COLLECTION 2026</p>
+        <h1>Discover Your<br>Perfect Style.</h1>
+        <p>Find the best products at amazing prices.</p>
+        <a href="#products" class="shop-btn">Shop Now →</a>
+    </div>
+</section>
+
+<section class="products-section" id="products">
+    <h2>Our Products</h2>
+    <p class="subtitle">Explore our latest collection</p>
+
+    <div class="categories">
+        <button class="active" onclick="filterProducts('All', this)">All</button>
+        <button onclick="filterProducts('Fashion', this)">Fashion</button>
+        <button onclick="filterProducts('Electronics', this)">Electronics</button>
+        <button onclick="filterProducts('Accessories', this)">Accessories</button>
+    </div>
+
+    <div class="product-grid" id="product-list"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Why Shop With Us?</h2>
+    <p>Quality products, affordable prices and a shopping experience you'll love.</p>
+    <div class="features">
+        <div>🚚<h3>Free Delivery</h3><p>On selected orders</p></div>
+        <div>💳<h3>Secure Payment</h3><p>Safe checkout experience</p></div>
+        <div>⭐<h3>Best Quality</h3><p>Products you'll love</p></div>
+    </div>
+</section>
+
+<div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+        <h2>Your Cart 🛒</h2>
+        <button onclick="toggleCart()">✕</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button onclick="checkout()" class="checkout-btn">Checkout</button>
+    </div>
+</aside>
+
+<footer>
+    <h2>ShopEase.</h2>
+    <p>© 2026 ShopEase. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+    
